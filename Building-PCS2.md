@@ -5,12 +5,15 @@ If you are lucky, you can download a precompiled library package from [wxWidget'
 
 If you are not lucky, or wish to use a custom version of wxWidgets, you'll have to build and compile it from the source.  TODO: Provide link to wxWidget's "building from source" tutorial.
 
-PCS2 still currently uses 2.8, but there is an effort in upgrading to 3.0.2.
+PCS2 is being upgraded to use wxWidgets 3.0.5 in order to support VC 2019.
 
 Of particular note when referencing the library directories in project files/make files, is that wxWidget's will, for example, build to the vc_dll directory unless specified. So, you may need to rename your "vc120_dll" directory to "vc_dll," or modify the project file to reference the correct directory
 
 # Linking Boost
 Boost for the most part is a header-only library, thankfully PCS2 doesn't use any of the features in boost that require building (I hope). PCS2 uses Boost version 1.55 or later. You can get Boost [from here](http://www.boost.org/users/download/).
+
+## Linking Boost on Windows
+It is highly recommended that you set the `BOOST_ROOT`, `BOOST_INCLUDEDIR`, and `BOOST_LIBRARYDIR` environment variables to help CMake find the right libraries. In modern installations of Boost, you will often find that `BOOST_ROOT` and `BOOST_INCLUDEDIR` are identical, with `BOOST_LIBRARYDIR` being somewhere within the directory structure.
 
 # Linking DevIL
 The last dependency to link to is DevIL, a image loading and manipulation library that PCS2 uses to handle the various texture and material formats. You can get DevIL [from here](http://openil.sourceforge.net/download.php).
