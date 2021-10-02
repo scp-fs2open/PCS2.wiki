@@ -21,7 +21,7 @@ The last dependency to link to is DevIL, a image loading and manipulation librar
 ## Linking DevIL on Windows
 Get the [DevIL 1.7.8 SDK](http://downloads.sourceforge.net/openil/DevIL-SDK-x86-1.7.8.zip) and extract it to a directory of your choice. z64555 recommends to extract it to C:\Code\DevIL\DevIL-SDK since the hierarchy is similar to what the DevIL developers use.
 
-Set up a Windows Environment variable named $(DevIL_ROOT) and have it reference your install location (such as C:\Code\DevIL\DevIL-SDK).
+Set up a Windows Environment variable named `DevIL_ROOT` and have it reference your install location (such as C:\Code\DevIL\DevIL-SDK).
 
 # Building on Linux (Debbie Stretch)
 
