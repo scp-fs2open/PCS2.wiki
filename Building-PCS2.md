@@ -7,10 +7,10 @@ If you are not lucky, or wish to use a custom version of wxWidgets, you'll have 
 
 PCS2 is being upgraded to use wxWidgets 3.0.5 in order to support VC 2019.
 
-Of particular note when referencing the library directories in project files/make files, is that wxWidget's will, for example, build to the vc_dll directory unless specified. So, you may need to rename your "vc120_dll" directory to "vc_dll," or modify the project file to reference the correct directory
+It is recommended to install wxWidgets to `C:/Code/wxWidgets-3.0.5` on Windows as this will allow CMake to find it automatically.
 
 # Linking Boost
-Boost for the most part is a header-only library, thankfully PCS2 doesn't use any of the features in boost that require building (I hope). PCS2 uses Boost version 1.55 or later. You can get Boost [from here](http://www.boost.org/users/download/).
+Boost for the most part is a header-only library, thankfully PCS2 doesn't use any of the features in boost that require building (I hope). PCS2 uses Boost version 1.72 or later. You can get Boost [from here](http://www.boost.org/users/download/).
 
 ## Linking Boost on Windows
 It is highly recommended that you set the `BOOST_ROOT`, `BOOST_INCLUDEDIR`, and `BOOST_LIBRARYDIR` environment variables to help CMake find the right libraries. In modern installations of Boost, you will often find that `BOOST_ROOT` and `BOOST_INCLUDEDIR` are identical, with `BOOST_LIBRARYDIR` being somewhere within the directory structure.
@@ -21,7 +21,7 @@ The last dependency to link to is DevIL, a image loading and manipulation librar
 ## Linking DevIL on Windows
 Get the [DevIL 1.7.8 SDK](http://downloads.sourceforge.net/openil/DevIL-SDK-x86-1.7.8.zip) and extract it to a directory of your choice. z64555 recommends to extract it to C:\Code\DevIL\DevIL-SDK since the hierarchy is similar to what the DevIL developers use.
 
-Set up a Windows Environment variable named $(DEVIL_PATH) and have it reference your install location (such as C:\Code\DevIL\DevIL-SDK).
+Set up a Windows Environment variable named $(DevIL_ROOT) and have it reference your install location (such as C:\Code\DevIL\DevIL-SDK).
 
 # Building on Linux (Debbie Stretch)
 
